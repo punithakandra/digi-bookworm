@@ -120,10 +120,6 @@ The `api` object in `src/lib/api.ts` is the boundary between the UI and data. To
 
 [Explore BookWorm Digital Library](https://khavila678-hash-bookworm-hub.vercel.app/)
 
-## Credits
-
-Created by K. Havila.
-
 ---
 
 **BookWorm – Dream, Read, Achieve! 📚**
