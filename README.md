@@ -4,6 +4,10 @@ BookWorm is a single-page web app for browsing libraries and their catalogs of b
 
 > **Status: front-end prototype.** All data lives in memory and resets on page reload, login accepts any password, and payments are simulated. There is no backend or database yet. See [Current limitations](#current-limitations).
 
+## Live demo
+
+[Explore BookWorm Digital Library](https://khavila678-hash-bookworm-hub.vercel.app/)
+
 ## Features
 
 **Readers (User dashboard)**
@@ -115,10 +119,6 @@ The `api` object in `src/lib/api.ts` is the boundary between the UI and data. To
 - Payment provider integration for purchases and fines
 - Due-date reminders by email or push notification
 - Live availability updates across devices
-
-## Live demo
-
-[Explore BookWorm Digital Library](https://khavila678-hash-bookworm-hub.vercel.app/)
 
 ---
 
